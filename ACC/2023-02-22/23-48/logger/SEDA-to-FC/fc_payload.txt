@@ -1,0 +1,4 @@
+{'state': 'Gemeld', 'signal_id': '7575b1aa-2d6e-49b6-b773-cd94649731e9', 'street': 'Bakhuizenstraat', 'huisnummer': '73', 'huisletter': '', 'huisnummertoevoeging': '', 'buurt': '', 'wijk': '', 'stadsdeel': 'Centrum', 'meldingtekst': 'no no dnnfh', 'gps_x': '4.297952192101347', 'gps_y': '52.068196461499745', 'source_id': 3894, 'category1': 'Afval', 'type_inzamelmiddel': 'Openbare weg', 'meldingscategorie': '', 'fractie': 'Veegvuil', 'department': 'HVB', 'free_text': ''} 
+ 
+{'state': 'Gemeld', 'signal_id': '61edcfd0-4083-4662-aff6-4cc07a475920', 'street': 'Terletstraat', 'huisnummer': '19', 'huisletter': '', 'huisnummertoevoeging': '', 'buurt': '', 'wijk': '', 'stadsdeel': 'Escamp', 'meldingtekst': 'Tsja....', 'gps_x': '4.288762009513266', 'gps_y': '52.06362266664969', 'source_id': 3897, 'category1': 'Afval', 'type_inzamelmiddel': 'Openbare weg', 'meldingscategorie': '', 'fractie': 'Veegvuil', 'department': 'HVB', 'free_text': ''} 
+ 
