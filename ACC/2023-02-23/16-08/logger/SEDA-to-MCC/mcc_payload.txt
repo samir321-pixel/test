@@ -1,0 +1,4 @@
+{'state': 'Gemeld', 'signal_id': '4182b3db-954a-40e7-a942-2ccfb5385c7c', 'street': 'Hobbemaplein', 'huisnummer': '8', 'huisletter': '', 'huisnummertoevoeging': '', 'buurt': '', 'wijk': '', 'stadsdeel': 'Centrum', 'meldingtekst': 'test waste near road  | AI', 'gps_x': '4.29717421687664', 'gps_y': '52.06726552449131', 'category1': 'Afval', 'fractie': 'Chemisch afval', 'type_inzamelmiddel': 'Openbare weg', 'meldingscategorie': 'Klein chemisch afval', 'source_id': 3915} 
+ 
+{'state': 'Gemeld', 'signal_id': '784dc0f5-1e4e-49bc-9dd8-09ea2226fd32', 'street': 'Kalvermarkt', 'huisnummer': '53', 'huisletter': '', 'huisnummertoevoeging': '', 'buurt': '', 'wijk': '', 'stadsdeel': 'Centrum', 'meldingtekst': 'kopje leeg | AI', 'gps_x': '4.3186535', 'gps_y': '52.0784974', 'category1': 'Other', 'fractie': 'Other', 'type_inzamelmiddel': 'Other', 'meldingscategorie': 'Other', 'source_id': 3916} 
+ 
