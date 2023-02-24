@@ -1,0 +1,29 @@
+---------- >> Source: Melding Doen Signal created in SEDA Status Code: 201 << ----------
+---------- >> Added to Queue to Send Other Department 3920 - Uploaded Attachment False- Other Department False << ----------
+---------- >> Source: scheveningenmeldt Signal created in SEDA Status Code: 201 << ----------
+---------- >> Updates for Report 3920 From FC << ----------
+---------- >> Category URL generated, Status code: 200 << ----------
+---------- >> Report 3920 Category Change http://seda-backend-api:8080/signals/v1/public/terms/categories/Other/Other/Other/Other, Status Code: 200 << ----------
+---------- >> 3920 Updates processing in SEDA from FC << ----------
+---------- >> Report 3920 >> Geannuleerd, Status Code: 200 << ----------
+---------- >> Report 3920 >> Afgewezen image Not Uploaded, Status Code: 400 << ----------
+---------- >> Note Added For 3919, Status Code 200 << ----------
+---------- >> Updates for Report 3919 From MB << ----------
+---------- >> Category URL generated, Status code: 200 << ----------
+---------- >> Report 3919 Category Change http://seda-backend-api:8080/signals/v1/public/terms/categories/Afval/Dieren%20en%20hondenpoep/Dode%20dieren%20op%20straat, Status Code: 200 << ----------
+---------- >> 3919 Updates processing in SEDA from MB << ----------
+---------- >> Report 3919 >> Afgehandeld image Uploaded, Status Code: 201 << ----------
+---------- >> Report 3919 >> Afgehandeld, Status Code: 200 << ---------- 
+---------- >> Category Flow Started MB SEDA MB << ----------
+---------- >> Sending to MB Initiated For Report SEDA-3919 << ----------
+---------- >> Report 3919 Deleted In FAC << ----------
+---------- >> Report Publish To MB: 201 << ----------
+---------- >> Updates for Report 3659 From MB << ----------
+---------- >> Category URL generated, Status code: 200 << ----------
+---------- >> Report 3659 Category Change http://seda-backend-api:8080/signals/v1/public/terms/categories/Afval/Dieren%20en%20hondenpoep/Ratten%20in%20openbare%20ruimte, Status Code: 200 << ----------
+---------- >> 3659 Updates processing in SEDA from MB << ----------
+---------- >> Report 3659 >> Afgehandeld, Status Code: 200 << ---------- 
+---------- >> Category Flow Started MB SEDA MB << ----------
+---------- >> Sending to MB Initiated For Report SEDA-3659 << ----------
+---------- >> Report 3659 Deleted In FAC << ----------
+---------- >> Report Publish To MB: 201 << ----------
