@@ -1,0 +1,15 @@
+---------- >> Updating Signal ID >> 3919 << ----------
+---------- >> Category Directing Flow Started SEDA MB << ----------
+---------- >> Sending to MB Initiated For Report SEDA-3919 << ----------
+---------- >> Report 3919 Deleted In FAC << ----------
+---------- >> Report Publish To MB: 201 << ----------
+---------- >> Attachment Uploading Started for 3920 << ----------
+---------- >> Uploaded on SEDA, Status Code: 400 << ----------
+---------- >> Added to Queue to Send Other Department 3920 - Updated False << ----------
+---------- >> Updating Signal ID >> 3920 << ----------
+---------- >> Report 3920 Deleted In MB, FAC 201 201 << ----------
+---------- >> Updating Signal ID >> 3920 << ----------
+---------- >> Category Directing Flow Started SEDA FC << ----------
+---------- >> Sending to FC Initiated For Report SEDA-3920 << ----------
+---------- >> Report 3920 Deleted In MB << ----------
+---------- >> Report Publish To FC: 201 << ----------
