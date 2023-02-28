@@ -1,0 +1,48 @@
+---------- >> Attachment Uploading Started for 3921 << ----------
+---------- >> Uploaded on SEDA, Status Code: 400 << ----------
+---------- >> Added to Queue to Send Other Department 3921 - Updated False << ----------
+---------- >> Updating Signal ID >> 3921 << ----------
+---------- >> Source Flow Started SEDA MCC << ----------
+---------- >> Sending to MCC Initiated For Report SEDA-3921 << ----------
+---------- >> Report Publish To MCC: 201 << ----------
+---------- >> Category Directing Flow Started SEDA HMS << ----------
+---------- >> Sending to HMS Initiated For Report SEDA-3921 << ----------
+---------- >> During HMS Sending signal id as << ----------  3921
+---------- >> Report 3921 Deleted In FAC and MB << ----------
+---------- >> SEDA-Translator Data Saved In Rabbit MQ for 3921 << ----------
+---------- >> Attachment Uploading Started for 3922 << ----------
+---------- >> Uploaded on SEDA, Status Code: 400 << ----------
+---------- >> Added to Queue to Send Other Department 3922 - Updated False << ----------
+---------- >> Updating Signal ID >> 3922 << ----------
+---------- >> Source Flow Started SEDA MCC << ----------
+---------- >> Sending to MCC Initiated For Report SEDA-3922 << ----------
+---------- >> Report Publish To MCC: 201 << ----------
+---------- >> Category Directing Flow Started SEDA HMS << ----------
+---------- >> Sending to HMS Initiated For Report SEDA-3922 << ----------
+---------- >> During HMS Sending signal id as << ----------  3922
+---------- >> Report 3922 Deleted In FAC and MB << ----------
+---------- >> SEDA-Translator Data Saved In Rabbit MQ for 3922 << ----------
+---------- >> Attachment Uploading Started for 3923 << ----------
+---------- >> Uploaded on SEDA, Status Code: 400 << ----------
+---------- >> Added to Queue to Send Other Department 3923 - Updated False << ----------
+---------- >> Updating Signal ID >> 3923 << ----------
+---------- >> Source Flow Started SEDA MCC << ----------
+---------- >> Sending to MCC Initiated For Report SEDA-3923 << ----------
+---------- >> Report Publish To MCC: 201 << ----------
+---------- >> Category Directing Flow Started SEDA HMS << ----------
+---------- >> Sending to HMS Initiated For Report SEDA-3923 << ----------
+---------- >> During HMS Sending signal id as << ----------  3923
+---------- >> Report 3923 Deleted In FAC and MB << ----------
+---------- >> SEDA-Translator Data Saved In Rabbit MQ for 3923 << ----------
+---------- >> Attachment Uploading Started for 3924 << ----------
+---------- >> Uploaded on SEDA, Status Code: 400 << ----------
+---------- >> Added to Queue to Send Other Department 3924 - Updated False << ----------
+---------- >> Updating Signal ID >> 3924 << ----------
+---------- >> Source Flow Started SEDA MCC << ----------
+---------- >> Sending to MCC Initiated For Report SEDA-3924 << ----------
+---------- >> Report Publish To MCC: 201 << ----------
+---------- >> Category Directing Flow Started SEDA HMS << ----------
+---------- >> Sending to HMS Initiated For Report SEDA-3924 << ----------
+---------- >> During HMS Sending signal id as << ----------  3924
+---------- >> Report 3924 Deleted In FAC and MB << ----------
+---------- >> SEDA-Translator Data Saved In Rabbit MQ for 3924 << ----------
