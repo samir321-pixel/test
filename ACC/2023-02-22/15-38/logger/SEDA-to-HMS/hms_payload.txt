@@ -1,2 +1,0 @@
-{'state': 'Gemeld', 'gemeente': 'Gemeente Den Haag', 'organisatie': 'HMS', 'signal_id': '3892', 'incident_start_date': '2023-02-22T14:37:03.079', 'postcode': '2533 XW', 'huisnummer': '154', 'huisletter': '', 'huisnummertoevoeging': '', 'fractie': 'Textiel', 'type_inzamelmiddel': 'Verzamelcontainer', 'meldingcategorie': 'Brandschade', 'meldingtekst': 'weird socks | AI', 'bijlagen_afhandeling': [], 'updated_at': '2023-02-22T14:37:03.079', 'gps_x': 4.28715280027704, 'gps_y': 52.04774098233659} 
- 

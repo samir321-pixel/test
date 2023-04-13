@@ -1,4 +1,0 @@
-{'state': 'Gemeld', 'signal_id': '600724c9-cc8e-4219-86b5-5b9edf4ce293', 'street': 'Zusterstraat', 'huisnummer': '120', 'huisletter': '', 'huisnummertoevoeging': '', 'buurt': '', 'wijk': '', 'stadsdeel': 'Centrum', 'meldingtekst': 'Found a dog | BG120', 'gps_x': '4.2955821355', 'gps_y': '52.0720341142', 'category1': 'Afval', 'fractie': 'Zakken en dozen', 'type_inzamelmiddel': 'Naast Container', 'meldingscategorie': '', 'source_id': 3891} 
- 
-{'state': 'Gemeld', 'signal_id': 'c2226b82-d14f-4679-836f-78886b495cd4', 'street': 'De Lannoystraat', 'huisnummer': '154', 'huisletter': '', 'huisnummertoevoeging': '', 'buurt': '', 'wijk': '', 'stadsdeel': 'Escamp', 'meldingtekst': 'weird socks | AI', 'gps_x': '4.28715280027704', 'gps_y': '52.04774098233659', 'category1': 'Afval', 'fractie': 'Textiel', 'type_inzamelmiddel': 'Verzamelcontainer', 'meldingscategorie': 'Brandschade', 'source_id': 3892} 
- 

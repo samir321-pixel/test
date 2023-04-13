@@ -1,2 +1,0 @@
-{'state': 'Gemeld', 'signal_id': '600724c9-cc8e-4219-86b5-5b9edf4ce293', 'street': 'Zusterstraat', 'huisnummer': '120', 'huisletter': '', 'huisnummertoevoeging': '', 'buurt': '', 'wijk': '', 'stadsdeel': 'Centrum', 'meldingtekst': 'Found a dog | BG120', 'gps_x': '4.2955821355', 'gps_y': '52.0720341142', 'source_id': 3891, 'category1': 'Afval', 'type_inzamelmiddel': 'Naast Container', 'meldingscategorie': '', 'fractie': 'Zakken en dozen', 'department': 'HWB', 'free_text': ''} 
- 

@@ -1,2 +1,0 @@
-{'state': 'Gemeld', 'signal_id': '45038328-7498-401a-a4e2-9fbff744c06a', 'street': 'Acaciastraat', 'huisnummer': '101', 'huisletter': '', 'huisnummertoevoeging': '', 'buurt': '', 'wijk': '', 'stadsdeel': 'Segbroek', 'meldingtekst': 'TEST waste near road', 'gps_x': '4.27170984', 'gps_y': '52.0775729', 'source_id': 3920, 'category1': 'Afval', 'type_inzamelmiddel': 'Naast Container', 'meldingscategorie': '', 'fractie': 'Veegvuil', 'department': 'HVB', 'free_text': ''} 
- 
