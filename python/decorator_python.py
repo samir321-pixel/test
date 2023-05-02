@@ -1,6 +1,4 @@
 def uppercase_decorator(function):
-    print(function)
-
     def test():
         make_uppercase = function().upper()
         return make_uppercase
