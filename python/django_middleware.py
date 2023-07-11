@@ -21,6 +21,7 @@ file matters. The request passes through each middleware component in the order 
 passes through them in reverse order.
 """
 
+
 # myapp/middleware.py
 
 class CustomHeaderMiddleware:
@@ -28,10 +29,10 @@ class CustomHeaderMiddleware:
         self.get_response = get_response
 
     def __call__(self, request):
-        # Code to execute before the view is called
+        # Code executed before processing the request
+        print("before going to viewset")
+        # Process the request
         response = self.get_response(request)
-        # Code to execute after the view has returned a response
-
-        # Add a custom header to the response
-        response['X-Custom-Header'] = 'Hello from CustomHeaderMiddleware'
+        # Code executed before processing the response
+        print("after execution of viewset")
         return response
