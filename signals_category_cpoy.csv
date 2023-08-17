@@ -1,0 +1,2 @@
+id,name,handling,parent_id,slug,is_active,description,handling_message,category_level_name1,category_level_name2,category_level_name3,category_level_name4,city_id,country_id,filter_label,is_public,extra_properties
+346,Meldpunt,REST,,meldpunt-overlast-daklozen-bedelen,t,,,Meldpunt,Overlast,Daklozen en bedelen,,1,1,Meldpunt-Overlast-Daklozen en bedelen,,f,'{"EN": {"category1": "Meldpunt", "category2": "Overlast", "category3": "Daklozen en bedelen,", "category4": ""}, "code": "NoUpdates", "department": 30, "last_updated": "2022-06-14 14:49:03.993556"}'
