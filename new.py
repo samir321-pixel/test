@@ -14,4 +14,9 @@ def commit_to_git_in_the_past(date, message):
     subprocess.run(["git", "push"])
 
 
-commit_to_git_in_the_past("2025-08-06", "My commit message")
+commit_to_git_in_the_past("2025-08-13", "My commit message")
+commit_to_git_in_the_past("2025-08-12", "My commit message")
+commit_to_git_in_the_past("2025-08-20", "My commit message")
+commit_to_git_in_the_past("2025-08-22", "My commit message")
+commit_to_git_in_the_past("2025-08-26", "My commit message")
+commit_to_git_in_the_past("2025-08-28", "My commit message")
